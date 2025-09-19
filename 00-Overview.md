@@ -1,5 +1,3 @@
-# 00-Overview
-
 Estaré definiendo lo que hay hasta ahora en la landing
 
 ---
@@ -17,9 +15,8 @@ Estaré definiendo lo que hay hasta ahora en la landing
 ## Areas de trabajo
 
 Podemos categorizar los pendientes en:  
-
-- **Visuales**  
-- **Funcional**  
-- **Buenas prácticas**  
+- [**Visuales**](01-Visual)  
+- [**Funcional**](02-Funcional)  
+- [**Buenas prácticas**](03-Buenas-Prácticas)  
 
 Cada una tiene su página específica con checlist tentativos en esta Wiki.
